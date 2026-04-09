@@ -22,6 +22,6 @@
     "viem": "^2.43.3"
   },
   "dependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^6.1.0"
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0"
   }
 }
